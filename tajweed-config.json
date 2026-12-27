@@ -1,0 +1,145 @@
+{
+  "rules": [
+    {
+      "id": "tj-ghunnah",
+      "name": "Ghunnah",
+      "nameAr": "غنة",
+      "color": "#16a34a",
+      "bold": false,
+      "patterns": {
+        "mushaddad": true,
+        "ikhfa": true,
+        "iqlab": true,
+        "idghamGhunnah": true,
+        "meemSakinah": true
+      }
+    },
+    {
+      "id": "tj-silent",
+      "name": "Merged or silent",
+      "nameAr": "مدغم أو لا ينطق",
+      "color": "#9ca3af",
+      "bold": false,
+      "patterns": {
+        "lamShamsiyyah": true,
+        "idghamNoGhunnah": true,
+        "idghamOther": true,
+        "notPronounced": true
+      }
+    },
+    {
+      "id": "tj-qalqalah",
+      "name": "Qalqalah",
+      "nameAr": "قلقلة",
+      "color": "#0fa5f0",
+      "bold": false,
+      "letters": "قطبجد",
+      "patterns": {
+        "withSukun": true,
+        "ayahEnd": true
+      }
+    },
+    {
+      "id": "tj-heavy",
+      "name": "Heavy letters",
+      "nameAr": "تفخيم",
+      "color": "#0630a2",
+      "bold": true,
+      "letters": "خصضغطقظ",
+      "patterns": {
+        "letters": true,
+        "lamOfAllah": true
+      }
+    },
+    {
+      "id": "tj-ra-heavy",
+      "name": "Heavy ra",
+      "nameAr": "راء مفخمة",
+      "color": "#0331b0",
+      "bold": true,
+      "patterns": {
+        "voweled": true,
+        "sakin": true,
+        "ayahEnd": true
+      }
+    },
+    {
+      "id": "tj-ra-light",
+      "name": "Light ra",
+      "nameAr": "راء مرققة",
+      "color": "#3a8592",
+      "bold": false,
+      "patterns": {
+        "voweled": true,
+        "sakin": true,
+        "ayahEnd": true
+      }
+    },
+    {
+      "id": "tj-madd",
+      "name": "Madd lazim (6)",
+      "nameAr": "مد لازم",
+      "color": "#b50d0d",
+      "bold": true,
+      "patterns": {
+        "word": true,
+        "letters": true
+      }
+    },
+    {
+      "id": "tj-madd-muttasil",
+      "name": "Madd muttasil (4 or 5)",
+      "nameAr": "مد متصل",
+      "color": "#e8505b",
+      "bold": true,
+      "patterns": {
+        "muttasil": true
+      }
+    },
+    {
+      "id": "tj-madd-jaiz",
+      "name": "Madd ja'iz",
+      "nameAr": "مد جائز",
+      "color": "#ea580c",
+      "bold": true,
+      "patterns": {
+        "munfasil": true,
+        "silahKubra": true,
+        "arid": true,
+        "leen": true
+      }
+    },
+    {
+      "id": "tj-madd-tabii",
+      "name": "Madd tabi'i (2)",
+      "nameAr": "مد طبيعي",
+      "color": "#7c3aed",
+      "bold": false,
+      "patterns": {
+        "letter": true,
+        "silahSughra": true
+      }
+    },
+    {
+      "id": "tj-special",
+      "name": "Special places",
+      "nameAr": "مواضع خاصة",
+      "color": "#d97706",
+      "bold": true,
+      "patterns": {
+        "saktah": true,
+        "imalah": true,
+        "tashil": true,
+        "ishmam": true,
+        "seenSad": true,
+        "daf": true
+      }
+    }
+  ],
+  "sets": {
+    "idghamWithGhunnah": "ينمو",
+    "idghamNoGhunnah": "لر",
+    "ikhfa": "تثجدذزسشصضطظفقك"
+  },
+  "overrides": []
+}
