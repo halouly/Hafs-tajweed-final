@@ -48,6 +48,29 @@ How it works and its limits:
 - "Bold" is an outline of the letter: the mushaf font has a single weight.
 - The counts were compared with an independent dataset ([cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed)). **The coloring has not been reviewed by a scholar.**
 
+## Screens
+
+- **Home:** continue reading (with a play button), search, language, and a short ayah of the day that can be saved, shared or opened in its surah
+- **Surahs:** last read, quick links, and lists by surah, page (604), juz (30) and hizb (60, with quarters)
+- **Bookmarks** and **More:** every panel and setting, Dev Mode included
+- Choosing a hizb, quarter, juz or page shows **only its ayat**, one surah at a time. Playback stops at its end, and "continue reading" returns to the same part and ayah. In continuous mode this needs ayah timings; without them the app says so
+- The phone's back button closes an open panel, then goes back one screen. A small player stays visible while listening outside the reader
+
+**Pages, juz and hizb** follow the Madinah Mushaf in the Hafs reading (`PAGES` and `QUARTERS` in `index.html`):
+
+- **Pages:** from the King Fahd Complex data files (Hafs 1.8, 2.0 and Hafs Smart 8, which agree), read from copies on GitHub: [quran-data-kfgqpc](https://github.com/thetruetruth/quran-data-kfgqpc) and [quran-meta](https://github.com/quran-center/quran-meta). Quranpedia gives the same 604 pages. Tanzil follows an older print and differs on 24 pages
+- **Juz, hizb and quarters:** the 199 ۞ signs in the Complex's text, and the 41 quarters that begin a surah. Tanzil and Quranpedia agree on all 30 juz, all 60 hizbs and 239 of the 240 quarters. The exception is in Al-Hijr: the Complex's text has the sign at ayah 49, the others give 50. The app follows the text
+- Checked in the app: the pages, quarters, hizbs and juz each cover all 6,236 ayat once, in order
+
+## Saved audio
+
+More → **Saved audio** → **Choose a folder**. The app plays from the folder first and uses the internet when a file is missing.
+
+- Files are ordinary mp3s: `Hafs/{reciter}/surah/001.mp3`, `Hafs/{reciter}/ayah/001001.mp3`, and timings in `Hafs/{reciter}/timings/001.json`. The `Hafs` folder keeps them apart from other readings by the same reciter, so one folder can serve both apps
+- Nothing in the chosen folder is ever deleted, and a file that has content is never replaced
+- Browsers that cannot choose a folder keep the files inside the app, if they support it. "Clear cache" deletes those only
+- The browser may ask for permission again after a restart. Files in a cloud folder must be on the device to play offline
+
 ## Reciters (all Hafs)
 
 - **Ayah by ayah and continuous:** Al-Husary, Al-Minshawi, Abdul Basit, Alafasy, As-Sudais, Ash-Shuraim, Al-Ghamdi, Ash-Shatri, Al-Ajmi, Muhammad Ayyub, Yasser Ad-Dosari, Al-Qatami, Al-Juhani, Ali Jaber, Fares Abbad, Basfar, Hani Ar-Rifai
@@ -66,19 +89,21 @@ Conditions, letter overrides and colors. Changes are kept in this browser and wi
 
 ## Beside the Warsh app
 
-Both apps are on `halouly.github.io` and share browser storage, so:
+The apps can also run on one address (such as `halouly.github.io`), where they would share browser storage, so:
 
-- every setting here starts with `hafs_`;
+- every setting here starts with `hafs_`, and the saved-audio database and folder ID with `hafs-`;
 - offline files are kept in a database of this app only (IndexedDB `hafs-offline`), not in the shared cache, because the Warsh service worker deletes every cache it does not know;
 - this app never opens or deletes a cache, so the Warsh files are safe too.
 
-The text, colors and font work offline after the first visit. Recitations need a connection.
+The text, colors and font work offline after the first visit. Recitations work offline once saved.
 
 ## Sources and credits
 
 | Content | Source |
 |---|---|
 | Quran text and font | [King Fahd Glorious Quran Printing Complex](https://qurancomplex.gov.sa) |
+| Page positions | [King Fahd Complex](https://qurancomplex.gov.sa) data files, [Quranpedia.net](https://quranpedia.net) |
+| Juz, hizb and quarter check | [Tanzil](https://tanzil.net), [Quranpedia.net](https://quranpedia.net) |
 | Ayah-by-ayah audio | [EveryAyah](https://everyayah.com) |
 | Full-surah audio and timings | [MP3Quran API](https://mp3quran.net/ar/api) |
 | English translation (Saheeh International) and transliteration | [Al Quran Cloud](https://alquran.cloud/api) |
