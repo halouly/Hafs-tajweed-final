@@ -1,7 +1,7 @@
 // Service worker of the Hafs reader.
 // The Warsh reader is on the same site (halouly.github.io). Its service worker removes every cache it does not know,
 // so this app keeps its offline files in a database of its own (IndexedDB "hafs-offline") and never opens, lists or deletes any cache.
-const VERSION = 'hafs-v1'; // change this when you upload new files
+const VERSION = 'hafs-v2'; // change this when you upload new files
 const DB = 'hafs-offline', STORE = 'files';
 const FILES = ['./', './index.html', './engine.js', './manifest.json', './tajweed-config.json', './fonts/KFGQPC-Hafs-V30.ttf', './icons/icon-192.png', './icons/icon-512.png'];
 for (let i = 1; i <= 114; i++) FILES.push(`./data/${i}.json`);
